@@ -10,6 +10,8 @@
   --line: #e9e5dc;
   --paper: #fffefa;
   --green: #35735e;
+  --clue-exact: #2f8a50;
+  --clue-misplaced: #c65f0b;
   --mono: 'Courier New', monospace;
 }
 
@@ -80,8 +82,8 @@ button:focus-visible { outline: 3px solid #79a58f; outline-offset: 3px; }
 .peg-slot.filled.selected { border: 2px solid #fff; outline: 1px solid #47795f; }
 .clue-grid { width: 32px; display: grid; grid-template-columns: repeat(2, 8px); grid-template-rows: repeat(2, 8px); gap: 3px; justify-content: center; }
 .clue-pin { width: 8px; height: 8px; border-radius: 50%; border: 1px solid #e9e5dc; background: #faf9f5; }
-.clue-pin.exact { background: #3c4440; border-color: #3c4440; }
-.clue-pin.misplaced { background: #d9d4c9; border-color: #d9d4c9; }
+.clue-pin.exact { background: var(--clue-exact); border-color: var(--clue-exact); }
+.clue-pin.misplaced { background: var(--clue-misplaced); border-color: var(--clue-misplaced); }
 .board-footer { min-height: 43px; display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 11px; }
 .board-footer > span:first-child { display: inline-flex; align-items: center; gap: 7px; }
 .turn-indicator { width: 6px; height: 6px; border-radius: 50%; background: #cac9c1; }
@@ -137,6 +139,8 @@ button:focus-visible { outline: 3px solid #79a58f; outline-offset: 3px; }
   --line: #3a463d;
   --paper: #202922;
   --green: #a4cfae;
+  --clue-exact: #72dc91;
+  --clue-misplaced: #ffad5c;
 }
 
 :root[data-theme='dark'] body {
@@ -168,8 +172,8 @@ button:focus-visible { outline: 3px solid #79a58f; outline-offset: 3px; }
 :root[data-theme='dark'] .peg-slot.filled { border-color: transparent; background: var(--peg-color); }
 :root[data-theme='dark'] .peg-slot.filled.selected { border-color: #202922; outline-color: #a4cfae; }
 :root[data-theme='dark'] .clue-pin { border-color: #4a574d; background: #29332b; }
-:root[data-theme='dark'] .clue-pin.exact { border-color: #dce8dd; background: #dce8dd; }
-:root[data-theme='dark'] .clue-pin.misplaced { border-color: #89968b; background: #89968b; }
+:root[data-theme='dark'] .clue-pin.exact { border-color: var(--clue-exact); background: var(--clue-exact); }
+:root[data-theme='dark'] .clue-pin.misplaced { border-color: var(--clue-misplaced); background: var(--clue-misplaced); }
 :root[data-theme='dark'] .turn-indicator { background: #778379; }
 :root[data-theme='dark'] .turn-indicator.is-playing { background: #8bc69a; box-shadow: 0 0 0 3px #344c39; }
 :root[data-theme='dark'] .secret-reveal { color: #b4d9ba; }
