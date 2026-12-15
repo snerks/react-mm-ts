@@ -55,6 +55,13 @@ function App() {
   const [selectedSlot, setSelectedSlot] = useState<number | null>(null)
   const [status, setStatus] = useState<GameStatus>('playing')
   const [rulesOpen, setRulesOpen] = useState(false)
+  const [darkMode, setDarkMode] = useState(true)
+
+  const toggleTheme = () => {
+    const nextDarkMode = !darkMode
+    setDarkMode(nextDarkMode)
+    document.documentElement.dataset.theme = nextDarkMode ? 'dark' : 'light'
+  }
 
   const startNewGame = () => {
     setSecret(makeSecret())
@@ -116,6 +123,14 @@ function App() {
           <span>THE LOGIC CLUB</span>
         </a>
         <div className="topbar-actions">
+          <button
+            className="text-button theme-toggle"
+            onClick={toggleTheme}
+            aria-label={`Switch to ${darkMode ? 'light' : 'dark'} mode`}
+            aria-pressed={darkMode}
+          >
+            {darkMode ? 'Light' : 'Dark'}
+          </button>
           <button className="text-button rules-toggle" onClick={() => setRulesOpen(!rulesOpen)}>
             {rulesOpen ? 'Close rules' : 'How to play'}
           </button>

@@ -18,6 +18,8 @@ Build a four-color guess from the palette and submit it to see the clues:
 
 Crack the code in ten guesses. Colors may repeat.
 
+Dark mode is enabled by default. Use the theme button in the header to switch to light mode.
+
 ## Build
 
 ```sh
