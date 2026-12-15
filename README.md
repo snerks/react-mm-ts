@@ -24,3 +24,13 @@ Crack the code in ten guesses. Colors may repeat.
 npm run build
 npm run preview
 ```
+
+## Deploy to GitHub Pages
+
+```sh
+npm run deploy
+```
+
+This builds the app and publishes `dist` to the `gh-pages` branch. In the
+repository's **Settings → Pages**, select **Deploy from a branch**, then choose
+the `gh-pages` branch and `/ (root)` as the folder.
